@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portafolio | Julio César Manrique</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    
+    <nav class="barra-menu">
+        <a href="#inicio" class="logo">JCM<span>.</span></a>
+
+        <div class="menu">
+            <a href="#inicio">Inicio</a>
+            <a href="#sobre-mi">Sobre mí</a>
+            <a href="#habilidades">Habilidades</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#contacto">Contacto</a>
+        </div>
+    </nav>
+
+    <section id="inicio" class="principal">
+
+        <div class="contenido">
+            <p class="etiqueta">PORTAFOLIO PERSONAL</p>
+
+            <h1>
+                Mi portafolio
+                <span>web.</span>
+            </h1>
+
+            <div class="linea"></div>
+
+            <h2>Julio César Manrique Buitrago</h2>
+
+            <p class="descripcion">
+                Desarrollo web · Programación · Creatividad
+            </p>
+
+            <a href="#proyectos" class="boton">
+                Ver mis proyectos →
+            </a>
+        </div>
+
+        <div class="codigo">
+            <p class="comentario">// Bienvenido a mi portafolio</p>
+            <p><span class="palabra">const</span> desarrollador = {</p>
+            <p class="sangria">
+                nombre: <span class="texto">'Julio César'</span>,
+            </p>
+            <p class="sangria">
+                interes: <span class="texto">'Programación'</span>,
+            </p>
+          
+            <p>};</p>
+        </div>
+
+    </section>
+
+    <!-- SOBRE MI -->
+    <section id="sobre-mi" class="seccion">
+
+        <p class="etiqueta">CONÓCEME</p>
+        <h2>Sobre mí</h2>
+
+        <p class="texto-seccion">
+            Hola, soy Julio César Manrique Buitrago, Tengo 6 semestres de 
+            ingenieria de sistemas Actualmente sigo estudiando y por otro 
+            lado, estoy desarrollando un tecnologo en analisis y desarrollo
+            de software. Me interesa la programación y el desarrollo de páginas web.
+             Me gusta  desarrollar soluciones y mejorar mis
+            habilidades 
+        </p>
+
+    </section>
+
+  
+    <section id="habilidades" class="seccion">
+
+        <p class="etiqueta">LO QUE ESTOY APRENDIENDO</p>
+        <h2>Mis habilidades</h2>
+
+        <div class="lista-habilidades">
+            <div class="habilidad">HTML</div>
+            <div class="habilidad">CSS</div>
+            <div class="habilidad">JavaScript</div>
+            <div class="habilidad">Python</div>
+            <div class="habilidad">Trabajo en equipo</div>
+        </div>
+
+    </section>
+
+    <section id="proyectos" class="proyectos">
+
+        <p class="etiqueta">MI TRABAJO</p>
+        <h2>Mis proyectos</h2>
+
+        <p class="subtitulo">
+            Algunos de los sistemas que he desarrollado
+        </p>
+
+        <div class="contenedor-proyectos">
+
+            <div class="tarjeta-proyecto">
+
+                <div class="carrusel">
+
+                    <img src="tienda/inicio.jpeg"
+                         class="imagen-carrusel activa"
+                         alt="Inicio de La aventura de estrellitas">
+
+                    <img src="tienda/menu.jpeg"
+                         class="imagen-carrusel"
+                         alt="Menú de La aventura de estrellitas">
+
+                    <button class="flecha anterior"
+                            onclick="cambiarImagen(this, -1)"
+                            aria-label="Imagen anterior">
+                        &#10094;
+                    </button>
+
+                    <button class="flecha siguiente"
+                            onclick="cambiarImagen(this, 1)"
+                            aria-label="Imagen siguiente">
+                        &#10095;
+                    </button>
+
+                    <span class="numero-imagen">01 / 02</span>
+
+                </div>
+
+                <div class="info-proyecto">
+
+                    <span class="categoria">SISTEMA POS</span>
+
+                    <h3>La aventura de estrellitas</h3>
+
+                    <p>
+                        Sistema POS para una tienda de mascotas que integra
+                        ventas, administración y contabilidad de la empresa.
+                    </p>
+
+                    <div class="tecnologias">
+                        <span>Python</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+
+                </div>
+            </div>
+
+            
+            <div class="tarjeta-proyecto">
+
+                <div class="carrusel">
+
+                    <img src="elite/principal.jpeg"
+                         class="imagen-carrusel"
+                         alt="Página principal de Elite Fitness">
+
+                    <img src="elite/principal2.jpeg"
+                         class="imagen-carrusel"
+                         alt="Segunda pantalla de Elite Fitness">
+
+                    <img src="elite/acceso.jpeg"
+                         class="imagen-carrusel activa"
+                         alt="Acceso a Elite Fitness">
+
+                    <img src="elite/planes.jpeg"
+                         class="imagen-carrusel"
+                         alt="Planes de Elite Fitness">
+
+
+                    <button class="flecha anterior"
+                            onclick="cambiarImagen(this, -1)"
+                            aria-label="Imagen anterior">
+                        &#10094;
+                    </button>
+
+                    <button class="flecha siguiente"
+                            onclick="cambiarImagen(this, 1)"
+                            aria-label="Imagen siguiente">
+                        &#10095;
+                    </button>
+
+                    <span class="numero-imagen">01 / 04</span>
+
+                </div>
+
+                
+
+                <div class="info-proyecto">
+
+                    <span class="categoria">GESTIÓN DEPORTIVA</span>
+
+                    <h3>Elite Fitness</h3>
+
+                    <p>
+                        Sistema de administración de gimnasio para organizar
+                        usuarios, consultar planes y realizar seguimiento físico.
+                    </p>
+
+                    <div class="tecnologias">
+                        <span>Python</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    
+    <section id="contacto" class="seccion contacto">
+
+        <p class="etiqueta">HABLEMOS</p>
+        <h2>Contacto</h2>
+
+        <p>
+            ¿Quieres conocer más sobre mis proyectos?
+        </p>
+
+        <a href="mailto:juliocesarmanrique17@gmail.com" class="boton">
+            juliocesarmanrique17@gmail.com
+        </a>
+
+    </section>
+
+  
+    <footer>
+        <p>© 2026 Julio César Manrique Buitrago</p>
+        <p>Portafolio personal</p>
+    </footer>
+
+  
+    <script>
+        function cambiarImagen(boton, direccion) {
+
+            const carrusel = boton.parentElement;
+            const imagenes = carrusel.querySelectorAll(".imagen-carrusel");
+            const contador = carrusel.querySelector(".numero-imagen");
+
+            let actual = 0;
+
+            imagenes.forEach(function(imagen, indice) {
+                if (imagen.classList.contains("activa")) {
+                    actual = indice;
+                }
+            });
+
+            imagenes[actual].classList.remove("activa");
+
+            actual = actual + direccion;
+
+            if (actual >= imagenes.length) {
+                actual = 0;
+            }
+
+            if (actual < 0) {
+                actual = imagenes.length - 1;
+            }
+
+            imagenes[actual].classList.add("activa");
+
+            contador.textContent =
+                String(actual + 1).padStart(2, "0") +
+                " / " +
+                String(imagenes.length).padStart(2, "0");
+        }
+    </script>
+
+</body>
+</html>
