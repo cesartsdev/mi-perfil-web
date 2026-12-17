@@ -2,11 +2,11 @@
 
 A responsive personal portfolio website built with **HTML5, CSS3, and JavaScript** to showcase my software engineering background, technical skills, and featured software systems.
 
-🔗 **Live Demo:** [https://cesartsdev.github.io/mi-perfil-web](https://cesartsdev.github.io/mi-perfil-web)
+ **Live Demo:** [https://cesartsdev.github.io/mi-perfil-web](https://cesartsdev.github.io/mi-perfil-web)
 
 ---
 
-## ✨ Features
+##  Features
 
 - **Hero & Developer Introduction:** Clean dark-themed landing section with custom typography (`Poppins`) and quick navigation.
 - **About Me & Skills:** Academic background (Systems Engineering & Software Analysis and Development) and core technical stack.
@@ -17,7 +17,7 @@ A responsive personal portfolio website built with **HTML5, CSS3, and JavaScript
 
 ---
 
-## 📸 Project Previews Featured in the Portfolio
+## Project Previews Featured in the Portfolio
 
 | La aventura de estrellitas (POS) | Elite Fitness (Gym Management) |
 | :---: | :---: |
@@ -25,7 +25,7 @@ A responsive personal portfolio website built with **HTML5, CSS3, and JavaScript
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Structure:** HTML5
 - **Styling:** CSS3 (Flexbox, CSS Grid, Responsive Media Queries)
@@ -34,7 +34,7 @@ A responsive personal portfolio website built with **HTML5, CSS3, and JavaScript
 
 ---
 
-## ⚙️ Run Locally
+##  Run Locally
 
 1. Clone the repository:
    ```bash
@@ -48,7 +48,7 @@ A responsive personal portfolio website built with **HTML5, CSS3, and JavaScript
 
 ---
 
-## 📬 Contact
+##  Contact
 
 - **GitHub:** [@cesartsdev](https://github.com/cesartsdev)
 - **Instagram:** [@cesarts.dev](https://www.instagram.com/cesarts.dev)
